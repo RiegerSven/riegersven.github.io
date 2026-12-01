@@ -1,19 +1,5 @@
 [
   {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
-    "section": "",
-    "text": "This publication list is will be (need to do some coding) based on my Zotero publication list. Most of the publications (and maybe some more) can also be found on Google scholar."
-  },
-  {
-    "objectID": "library.html",
-    "href": "library.html",
-    "title": "library",
-    "section": "",
-    "text": "Warning\n\n\n\nThis page is currently being updated… (2026-02-12)\n\n\n\n\n\n\n\n\n\n\n\nCoding and Teaching Library\n\n\n\nSoftware\n\n...\n\n\n\nWork in progress…\n\n\n\n\n\nFebruary 12, 2026\n\n\n\n\n\n\n\nWorkshop: Data documentation with R and Quarto\n\n\n\ndata documentation\n\nR and RStudio\n\nQuarto\n\n\n\nWorkshop for student assistants hosted at the Hector Research Institute for Education Sciences and Psychology (HIB) in Tübingen, Germany on April 13, 2023. The workshop introduces R and Quarto for data documentation.\n\n\n\n\n\nApril 13, 2023\n\n\n\n\n\nNo matching items"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Sven Rieger",
@@ -33,5 +19,12 @@
     "title": "Sven Rieger",
     "section": "Education",
     "text": "Education\n\nPhD in Psychology (Dr.rer.nat), 2014 - 2018, University of Tübingen\nStudies of Education Sciences and Psychology (M.Sc.), 2012 - 2014, University of Tübingen\nStudies of Education (B.A.), 2009 - 2012, University of Tübingen"
+  },
+  {
+    "objectID": "library.html",
+    "href": "library.html",
+    "title": "library",
+    "section": "",
+    "text": "Note\n\n\n\nThis page was originally intended to serve as a library of resources and references. Following my transition from GitHub to a self-hosted Git instance, no new resources will be added here.\n\n\n\n\n\n\n\n\n\n\n\nCoding and Teaching Library\n\n\n\nR\n\nQuarto\n\nResearch Methods\n\nReproducibility\n\nData Visualization\n\n\n\n\nA collection of coding and teaching materials covering research methods, data analysis with R, data visualization, and reproducible research workflows with R and Quarto. The library provides code snippets, and methodological explanations.\n\n\n\n\n\n\nDecember 1, 2026\n\n\n\n\n\n\n\nWorkshop: Data documentation with R and Quarto\n\n\n\ndata documentation\n\nR and RStudio\n\nQuarto\n\n\n\n\nWorkshop for student assistants hosted at the Hector Research Institute for Education Sciences and Psychology (HIB) in Tübingen, Germany on April 13, 2023. The workshop introduces R and Quarto for data documentation.\n\n\n\n\n\n\nApril 13, 2023\n\n\n\n\n\nNo matching items"
   }
 ]
