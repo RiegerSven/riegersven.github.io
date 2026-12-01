@@ -26,8 +26,6 @@ website:
         file: index.qmd 
       - text: library
         file: library.qmd
-      - text: publications
-        file: publications.qmd
       - icon: github
         href: https://github.com/RiegerSven/
 

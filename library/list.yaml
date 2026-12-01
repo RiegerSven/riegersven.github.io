@@ -1,10 +1,16 @@
 - title: "Coding and Teaching Library"
   path: https://riegersven.github.io/library/
-  description: Work in progress... 
-  date: "2026-02-12"  
+  description: >
+    A collection of coding and teaching materials covering research
+    methods, data analysis with R, data visualization, and reproducible
+    research workflows with R and Quarto. The library provides code snippets, and methodological explanations.
+  date: "2026-12-01"
   categories:
-    - Software
-    - ...
+    - R
+    - Quarto
+    - Research Methods
+    - Reproducibility
+    - Data Visualization
 - title: "Workshop: Data documentation with R and Quarto"
   path: https://riegersven.github.io/data-doc-workshop-2023/
   description: "Workshop for student assistants hosted at the Hector Research Institute for Education Sciences and Psychology (HIB) in Tübingen, Germany on April 13, 2023. The workshop introduces R and Quarto for data documentation." 

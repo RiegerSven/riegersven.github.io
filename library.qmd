@@ -13,8 +13,8 @@ format:
         link-external-newwindow: true
 ---
 
-::: {.callout-warning }
-
-This page is currently being updated... (2026-02-12)
-
+::: {.callout-note}
+This page was originally intended to serve as a library of resources
+and references. Following my transition from GitHub to a self-hosted
+Git instance, no new resources will be added here. 
 :::
